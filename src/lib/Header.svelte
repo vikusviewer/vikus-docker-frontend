@@ -53,7 +53,7 @@
 					</nav>
 					<div class="flex items-center border-l border-slate-200 ml-6 pl-6 dark:border-slate-800">
 						<a
-							href="https://github.com/cpietsch/vikus-docker"
+							href="https://github.com/vikusviewer/vikus-IIIF-generator"
 							target="_blank"
 							class="ml-2 block text-slate-400 hover:text-slate-500 dark:hover:text-slate-300"
 							><span class="sr-only">VIKUS IIIF Docker on GitHub</span><svg
