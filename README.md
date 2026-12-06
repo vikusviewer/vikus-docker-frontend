@@ -9,7 +9,7 @@ This is a simple frontend for the vikus-docker. It is used to create a VIKUS Vie
 3. Now you can change the settings of the VIKUS Viewer instance or just use the default settings by clicking the "Generate Instance" button
 
 ## vikus-docker backend
-https://github.com/cpietsch/vikus-docker
+https://github.com/vikusviewer/vikus-IIIF-generator
 
 
 ## Developing
